@@ -266,14 +266,14 @@ The platform implements defense-in-depth across the stack:
 
 ---
 
-## Author
+## Authors
 
-**Guillermo Andújar Martínez**
+**Guillermo Andújar Martínez** and **Guillermo Jiménez**
 
 [Portfolio](https://guillegas-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/guillermo-andújar-martínez/) · [guilleandumarti@gmail.com](mailto:guilleandumarti@gmail.com)
 
 ---
 
 <div align="center">
-<sub>Built as a final-year engineering project (TFG) · Universidad de Sevilla · 2025</sub>
+<sub>Final degree project (DAM) · IES Hermanos Machado · 2026</sub>
 </div>
