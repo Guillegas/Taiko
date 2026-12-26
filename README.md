@@ -270,7 +270,7 @@ The platform implements defense-in-depth across the stack:
 
 **Guillermo Andújar Martínez** and **Guillermo Jiménez**
 
-[Portfolio](https://guillegas-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/guillermo-andújar-martínez/) · [guilleandumarti@gmail.com](mailto:guilleandumarti@gmail.com)
+[Portfolio](https://guillegas.xyz) · [LinkedIn](https://www.linkedin.com/in/guillermo-andújar-martínez/) · [guilleandumarti@gmail.com](mailto:guilleandumarti@gmail.com)
 
 ---
 
